@@ -2,6 +2,12 @@
 
 Decentralized P2P gossip mesh with PlumTree epidemic broadcast, cryptographic framing, and vector-clock anti-entropy for autonomous multi-agent swarms.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/agent-p2p-gossip-mesh.git"
+```
+
 ## Features
 - **PlumTree Broadcast Engine**: Dynamic spanning tree construction with redundant loop pruning.
 - **Cryptographic Transport**: Ed25519 identity keypairs, SHA-256 digest validation, and AEAD encryption with replay prevention.
